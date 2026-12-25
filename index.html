@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07080c">
+<meta name="description" content="جيمز هَب — العب تيك تاك تو، سلم وثعبان، وشطرنج مع صاحبك أونلاين. لاعبين اتنين بكود غرفة، من غير تحميل ولا تسجيل.">
+<title>جيمز هَب · العب مع صاحبك</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d13'/%3E%3Cpath d='M32 12l6 14 14 2-10 10 2 14-12-7-12 7 2-14-10-10 14-2z' fill='%23e8c583'/%3E%3C/svg%3E">
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0" style="position:absolute">
+  <defs>
+    <linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3dcaa"/><stop offset=".55" stop-color="#e8c583"/><stop offset="1" stop-color="#c79a4e"/>
+    </linearGradient>
+  </defs>
+  <symbol id="ic-xo" viewBox="0 0 48 48">
+    <circle cx="15" cy="15" r="8" fill="none" stroke="url(#gGold)" stroke-width="3.4"/>
+    <path d="M27 27l12 12M39 27L27 39" fill="none" stroke="#8fb6ff" stroke-width="3.6" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="ic-snake" viewBox="0 0 48 48">
+    <rect x="5" y="5" width="10" height="10" rx="2.5" fill="#e8c583" opacity=".9"/>
+    <rect x="19" y="5" width="10" height="10" rx="2.5" fill="#8a7350" opacity=".55"/>
+    <rect x="33" y="5" width="10" height="10" rx="2.5" fill="#e8c583" opacity=".9"/>
+    <rect x="5" y="19" width="10" height="10" rx="2.5" fill="#8a7350" opacity=".55"/>
+    <rect x="19" y="19" width="10" height="10" rx="2.5" fill="#e8c583" opacity=".9"/>
+    <rect x="33" y="19" width="10" height="10" rx="2.5" fill="#8a7350" opacity=".55"/>
+    <rect x="5" y="33" width="10" height="10" rx="2.5" fill="#e8c583" opacity=".9"/>
+    <rect x="19" y="33" width="10" height="10" rx="2.5" fill="#8a7350" opacity=".55"/>
+    <rect x="33" y="33" width="10" height="10" rx="2.5" fill="#e8c583" opacity=".9"/>
+  </symbol>
+  <symbol id="ic-chess" viewBox="0 0 100 100">
+    <path d="M29 92h44c1-14-2-25-9-32 4-9 3-19-3-25-4-4-9-6-14-6l-8-15-9 5 6 13c-8 5-13 15-13 25 0 5 2 9 5 11 3 2 6 3 9 2 1 0 2-1 3-1-3 5-4 11-3 17z" fill="url(#gGold)"/>
+  </symbol>
+  <symbol id="ic-copy" viewBox="0 0 24 24"><path d="M9 9V5.5A1.5 1.5 0 0110.5 4h8A1.5 1.5 0 0120 5.5v8a1.5 1.5 0 01-1.5 1.5H15M5.5 9h8A1.5 1.5 0 0115 10.5v8A1.5 1.5 0 0113.5 20h-8A1.5 1.5 0 014 18.5v-8A1.5 1.5 0 015.5 9z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="ic-wa" viewBox="0 0 24 24"><path d="M12 3a9 9 0 00-7.7 13.6L3 21l4.5-1.2A9 9 0 1012 3z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 8.4c.3-.6.6-.6.9-.6h.6c.2 0 .4 0 .6.5l.7 1.6c.1.3 0 .5-.1.7l-.5.6c-.2.2-.2.4 0 .7.4.7 1 1.3 1.7 1.7.3.2.5.2.7 0l.6-.6c.2-.2.4-.2.7-.1l1.6.7c.3.2.5.3.5.6v.6c0 .4-.3.9-.9 1.2-.6.3-1.4.4-2.3.1-1-.3-2.3-1-3.4-2.1-1.1-1.1-1.8-2.4-2.1-3.4-.3-.9-.2-1.7.1-2.3z" fill="currentColor"/></symbol>
+  <symbol id="ic-back" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<div class="aurora" aria-hidden="true"></div>
+
+<main id="app">
+
+  <!-- ============ HOME ============ -->
+  <section class="screen is-active" id="screen-home">
+    <header class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><path d="M32 10l6.6 15.4L54 27l-11.6 10.6L45 54 32 46.2 19 54l2.6-16.4L10 27l15.4-1.6z" fill="url(#gGold)"/></svg>
+      </div>
+      <div class="brand-text">
+        <span class="brand-name">جيمز هَب</span>
+        <span class="brand-tag">لاعبين اتنين · أونلاين</span>
+      </div>
+    </header>
+
+    <div class="hero">
+      <h1>اختار لعبتك<br><span class="gold">وابعت الكود لصاحبك</span></h1>
+      <p>من غير تحميل، من غير تسجيل، ومن غير ما حد يعمل حساب. غرفة بكود، واللعب يبدأ.</p>
+    </div>
+
+    <div class="game-grid" id="game-grid"></div>
+
+    <p class="foot-note">شغّال على الموبايل والكمبيوتر · مفيش تحميل ولا حساب</p>
+  </section>
+
+  <!-- ============ SETUP ============ -->
+  <section class="screen" id="screen-setup">
+    <button class="back-btn" id="btn-back" type="button">
+      <svg class="ico" aria-hidden="true"><use href="#ic-back"/></svg><span>رجوع</span>
+    </button>
+
+    <div class="panel">
+      <div class="panel-head">
+        <div class="game-badge" id="setup-icon"></div>
+        <div>
+          <h2 id="setup-title">لعبة</h2>
+          <p id="setup-sub" class="muted">وصف</p>
+        </div>
+      </div>
+
+      <label class="field">
+        <span>اسمك</span>
+        <input id="name-input" type="text" maxlength="16" placeholder="مثال: سيف" autocomplete="nickname" enterkeyhint="next">
+      </label>
+
+      <button class="btn btn-primary" id="btn-create" type="button">
+        <span>اعمل غرفة جديدة</span>
+      </button>
+
+      <div class="divider"><span>أو ادخل بكود</span></div>
+
+      <label class="field">
+        <span>كود الغرفة</span>
+        <input id="code-input" class="code-input" type="text" maxlength="5" placeholder="ABCDE"
+               dir="ltr" inputmode="text" autocapitalize="characters" autocomplete="off" spellcheck="false" enterkeyhint="go">
+      </label>
+
+      <button class="btn btn-ghost" id="btn-join" type="button">ادخل الغرفة</button>
+      <p class="hint" id="setup-hint">الكود 5 حروف وأرقام، هتلاقيه مع اللي عمل الغرفة.</p>
+    </div>
+  </section>
+
+  <!-- ============ WAITING ROOM ============ -->
+  <section class="screen" id="screen-wait">
+    <div class="panel center">
+      <div class="wait-anim" aria-hidden="true"><i></i><i></i><i></i></div>
+      <h2>الغرفة جاهزة</h2>
+      <p class="muted" id="wait-game">ابعت الكود لصاحبك وخلاص</p>
+
+      <div class="code-chip">
+        <span id="room-code">-----</span>
+        <button class="mini-btn" id="btn-copy" type="button" aria-label="نسخ الكود">
+          <svg class="ico" aria-hidden="true"><use href="#ic-copy"/></svg><span>نسخ</span>
+        </button>
+      </div>
+
+      <button class="btn btn-primary" id="btn-share" type="button">
+        <svg class="ico" aria-hidden="true"><use href="#ic-wa"/></svg><span>ابعت على واتساب</span>
+      </button>
+
+      <div class="share-preview" id="share-preview" dir="rtl"></div>
+
+      <div class="status-line" id="wait-status"><span class="pulse"></span> مستني خصمك يدخل…</div>
+
+      <button class="btn btn-quiet btn-sm" id="btn-cancel" type="button">إلغاء الغرفة</button>
+    </div>
+  </section>
+
+  <!-- ============ GAME ============ -->
+  <section class="screen screen-game" id="screen-game">
+    <div class="topbar">
+      <button class="icon-btn" id="btn-leave" type="button" aria-label="خروج من الغرفة">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <div class="players" id="players"></div>
+    </div>
+
+    <div class="turn-bar" id="turn-bar"><span id="turn-text">دورك</span></div>
+
+    <div class="game-stage" id="game-stage"></div>
+
+    <div class="game-actions" id="game-actions"></div>
+
+    <div class="banner" id="banner" hidden></div>
+  </section>
+
+</main>
+
+<div class="modal-backdrop" id="modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-icon" id="modal-icon">!</div>
+    <h3 id="modal-title">عنوان</h3>
+    <p id="modal-text">نص</p>
+    <div class="modal-actions" id="modal-actions"></div>
+  </div>
+</div>
+
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
+<script src="peerjs.min.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
